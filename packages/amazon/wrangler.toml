@@ -1,0 +1,23 @@
+name = "amazon-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+# na (Americas), eu (Europe, UK, India, Middle East) or fe (Japan, Australia, Singapore)
+AMAZON_REGION = "eu"
+# A1F83G8C2ARO7P is the UK, ATVPDKIKX0DER the US
+AMAZON_MARKETPLACE_ID = "A1F83G8C2ARO7P"
+# "true" lets tools return customer personal data when asked to.
+ALLOW_PERSONAL_DATA = "false"
+# "true" also accepts the token as ?key= in the address. Addresses end up in
+# logs, so leave this off unless your MCP client cannot send a header.
+ALLOW_KEY_IN_URL = "false"
+
+# Makes each confirm token work once only. Created for you on first deploy.
+[[durable_objects.bindings]]
+name = "CONFIRM_LEDGER"
+class_name = "ConfirmLedger"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ConfirmLedger"]

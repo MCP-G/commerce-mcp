@@ -1,0 +1,12 @@
+# For local use with "npx wrangler dev". Copy to .dev.vars, which git ignores.
+# When deployed, set each of these with "npx wrangler secret put <NAME>".
+
+# At least 32 characters. Make one with: openssl rand -hex 32
+MCP_BEARER_TOKEN=
+
+XERO_CLIENT_ID=
+XERO_CLIENT_SECRET=
+XERO_TENANT_ID=
+# From the one-off authorisation in the README. Xero replaces it on first use;
+# after that the live one is kept in KV.
+XERO_REFRESH_TOKEN=

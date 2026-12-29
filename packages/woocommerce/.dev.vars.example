@@ -1,0 +1,11 @@
+# For local use with "npx wrangler dev". Copy to .dev.vars, which git ignores.
+# When deployed, set each of these with "npx wrangler secret put <NAME>".
+
+# At least 32 characters. Make one with: openssl rand -hex 32
+MCP_BEARER_TOKEN=
+
+# https only
+WC_STORE_URL=
+# A key with Read permission is enough
+WC_CONSUMER_KEY=
+WC_CONSUMER_SECRET=

@@ -1,0 +1,11 @@
+# For local use with "npx wrangler dev". Copy to .dev.vars, which git ignores.
+# When deployed, set each of these with "npx wrangler secret put <NAME>".
+
+# At least 32 characters. Make one with: openssl rand -hex 32
+MCP_BEARER_TOKEN=
+
+# Login with Amazon (LWA) credentials of your SP-API app. No AWS keys needed.
+LWA_CLIENT_ID=
+LWA_CLIENT_SECRET=
+LWA_REFRESH_TOKEN=
+AMAZON_SELLER_ID=

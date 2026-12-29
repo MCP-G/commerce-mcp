@@ -1,0 +1,12 @@
+name = "ebay-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+# EBAY_GB, EBAY_US, EBAY_DE, ...
+EBAY_MARKETPLACE_ID = "EBAY_GB"
+# "true" lets tools return customer personal data when asked to.
+ALLOW_PERSONAL_DATA = "false"
+# "true" also accepts the token as ?key= in the address. Addresses end up in
+# logs, so leave this off unless your MCP client cannot send a header.
+ALLOW_KEY_IN_URL = "false"

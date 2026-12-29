@@ -1,0 +1,16 @@
+name = "xero-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+# "true" lets tools return customer personal data when asked to.
+ALLOW_PERSONAL_DATA = "false"
+# "true" also accepts the token as ?key= in the address. Addresses end up in
+# logs, so leave this off unless your MCP client cannot send a header.
+ALLOW_KEY_IN_URL = "false"
+
+# Holds the rotating Xero refresh token. Create it with:
+#   npx wrangler kv namespace create XERO_TOKENS
+[[kv_namespaces]]
+binding = "XERO_TOKENS"
+id = "REPLACE_WITH_KV_ID"
